@@ -1,0 +1,18 @@
+{
+  "employeeName": "Ranga Akunuri",
+  "leaveType": "US - Personal",
+  "fromDate": "2025-10-20",
+  "toDate": "2025-10-21",
+  "invalidDateRange": {
+    "employeeName": "Ranga Akunuri",
+    "leaveType": "US - Personal",
+    "fromDate": "2025-10-25",
+    "toDate": "2025-10-20"
+  },
+  "missingFields": {
+    "employeeName": "",
+    "leaveType": "",
+    "fromDate": "",
+    "toDate": ""
+  }
+}

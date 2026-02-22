@@ -1,0 +1,30 @@
+{
+  "validUser": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "invalidUser": {
+    "username": "WrongUser",
+    "password": "WrongPassword"
+  },
+  "emptyUsername": {
+    "username": "",
+    "password": "admin123"
+  },
+  "emptyPassword": {
+    "username": "Admin",
+    "password": ""
+  },
+  "bothEmpty": {
+    "username": "",
+    "password": ""
+  },
+  "sqlInjection": {
+    "username": "admin' OR 1=1--",
+    "password": "password"
+  },
+  "longPassword": {
+    "username": "Admin",
+    "password": "thisisaverylongpasswordwhichmightcauseissues1234567890"
+  }
+}

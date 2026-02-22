@@ -1,0 +1,18 @@
+{
+  "newUser": {
+    "employeeName": "Ranga  Akunuri",
+    "username": "TestAdmin",
+    "password": "Password123!"
+  },
+  "passwordMismatch": {
+    "employeeName": "Ranga  Akunuri",
+    "username": "MismatchUser",
+    "password": "Password123!",
+    "confirmPassword": "DifferentPassword!"
+  },
+  "invalidPassword": {
+    "employeeName": "Ranga  Akunuri",
+    "username": "ShortPassUser",
+    "password": "123"
+  }
+}

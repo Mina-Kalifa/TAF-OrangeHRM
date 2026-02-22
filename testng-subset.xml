@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed Retry Suite" verbose="1">
+  <test name="Subset Selection" verbose="1">
+    <classes>
+      <class name="com.OrangeHRM.tests.ui.AdminTest"/>
+      <class name="com.OrangeHRM.tests.ui.DirectoryTest"/>
+      <class name="com.OrangeHRM.tests.ui.LeaveTest"/>
+      <class name="com.OrangeHRM.tests.ui.MyInfoTest"/>
+      <class name="com.OrangeHRM.tests.ui.PIMTest"/>
+      <class name="com.OrangeHRM.tests.ui.RecruitmentTest"/>
+    </classes>
+  </test>
+</suite>

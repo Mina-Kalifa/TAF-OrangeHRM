@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="OrangeHRM Regression Suite" parallel="tests" thread-count="3">
+
+    <listeners>
+        <listener class-name="com.OrangeHRM.listeners.TestNGListeners"/>
+    </listeners>
+
+    <test name="Authentication Tests">
+        <classes>
+            <class name="com.OrangeHRM.tests.ui.OrangeLoginTest"/>
+        </classes>
+    </test>
+
+    <test name="Admin & PIM Tests">
+        <classes>
+            <class name="com.OrangeHRM.tests.ui.PIMTest"/>
+            <class name="com.OrangeHRM.tests.ui.AdminTest"/>
+        </classes>
+    </test>
+
+    <test name="HR Workflows">
+        <classes>
+            <class name="com.OrangeHRM.tests.ui.LeaveTest"/>
+            <class name="com.OrangeHRM.tests.ui.RecruitmentTest"/>
+        </classes>
+    </test>
+
+    <test name="Other Modules Tests">
+        <classes>
+            <class name="com.OrangeHRM.tests.ui.MyInfoTest"/>
+            <class name="com.OrangeHRM.tests.ui.DashboardTest"/>
+            <class name="com.OrangeHRM.tests.ui.TimeTest"/>
+            <class name="com.OrangeHRM.tests.ui.DirectoryTest"/>
+            <class name="com.OrangeHRM.tests.ui.BuzzTest"/>
+            <class name="com.OrangeHRM.tests.ui.ClaimTest"/>
+            <class name="com.OrangeHRM.tests.ui.PerformanceTest"/>
+        </classes>
+    </test>
+
+</suite>
